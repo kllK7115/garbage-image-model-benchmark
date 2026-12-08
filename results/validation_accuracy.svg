@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 290" role="img" aria-labelledby="title desc">
+  <title id="title">Reported validation accuracy</title>
+  <desc id="desc">HOG plus SVM 68 percent, custom CNN 84 percent, MobileNetV2 91 percent. Scale zero to 100 percent.</desc>
+  <rect width="760" height="290" rx="14" fill="#f8fafc"/>
+  <g font-family="sans-serif" fill="#172554">
+    <text x="28" y="42" font-size="24" font-weight="700">Reported validation accuracy</text>
+    <text x="28" y="69" font-size="14">Waste image classification · six categories</text>
+    <g font-size="16">
+      <text x="28" y="117">HOG + SVM</text>
+      <text x="28" y="165">Custom CNN</text>
+      <text x="28" y="213">MobileNetV2</text>
+    </g>
+    <g fill="#e2e8f0">
+      <rect x="170" y="98" width="500" height="25" rx="4"/>
+      <rect x="170" y="146" width="500" height="25" rx="4"/>
+      <rect x="170" y="194" width="500" height="25" rx="4"/>
+    </g>
+    <g fill="#2563eb">
+      <rect x="170" y="98" width="340" height="25" rx="4"/>
+      <rect x="170" y="146" width="420" height="25" rx="4"/>
+      <rect x="170" y="194" width="455" height="25" rx="4" fill="#0f766e"/>
+    </g>
+    <g font-size="15" font-weight="700">
+      <text x="518" y="116">68%</text>
+      <text x="598" y="164">84%</text>
+      <text x="633" y="212">91%</text>
+    </g>
+    <path d="M170 240h500" stroke="#64748b"/>
+    <g font-size="13" text-anchor="middle">
+      <text x="170" y="260">0%</text>
+      <text x="295" y="260">25%</text>
+      <text x="420" y="260">50%</text>
+      <text x="545" y="260">75%</text>
+      <text x="670" y="260">100%</text>
+    </g>
+  </g>
+</svg>

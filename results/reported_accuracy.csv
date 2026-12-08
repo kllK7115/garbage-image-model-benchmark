@@ -1,0 +1,4 @@
+model,validation_accuracy
+HOG + SVM,0.68
+Custom CNN,0.84
+MobileNetV2,0.91
